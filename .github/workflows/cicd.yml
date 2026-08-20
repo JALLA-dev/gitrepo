@@ -1,4 +1,6 @@
 name: My CI/CD Pipeline
+name: Install HTML validator
+run: npm install -g html-validate
 
 on:
   push:
